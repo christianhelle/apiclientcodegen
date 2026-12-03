@@ -1,8 +1,8 @@
 # Changelog
 
-## [Unreleased](https://github.com/christianhelle/apiclientcodegen/tree/HEAD)
+## [1.45.0](https://github.com/christianhelle/apiclientcodegen/tree/1.45.0) (2026-11-27)
 
-[Full Changelog](https://github.com/christianhelle/apiclientcodegen/compare/1.44.0...HEAD)
+[Full Changelog](https://github.com/christianhelle/apiclientcodegen/compare/1.44.0...1.45.0)
 
 **Implemented enhancements:**
 
