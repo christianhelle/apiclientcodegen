@@ -118,7 +118,7 @@ namespace Rapicgen.Core.Installer
 
         private static bool IsOlderThan(string installedVersion, string requiredVersion)
         {
-            // kiota --version prints e.g. "1.39.0+<commit sha>"
+            // kiota --version prints e.g. "1.40.0+<commit sha>"
             var versionPart = installedVersion.Split('+', '-')[0].Trim();
             return !Version.TryParse(versionPart, out var installed) ||
                    installed < new Version(requiredVersion);
