@@ -101,7 +101,7 @@ namespace ApiClientCodeGen.Core.Tests.Installer
             mock.Verify(
                 c => c.Start(
                     It.IsAny<string>(),
-                    "tool install --global Microsoft.OpenApi.Kiota --version 1.39.0",
+                    "tool install --global Microsoft.OpenApi.Kiota --version 1.40.0",
                     null));
         }
         
@@ -111,7 +111,7 @@ namespace ApiClientCodeGen.Core.Tests.Installer
             DependencyInstaller sut)
         {
             var mock = Mock.Get(processLauncher);
-            SetupKiotaVersionOutput(mock, "1.39.0+abcdef");
+            SetupKiotaVersionOutput(mock, "1.40.0+abcdef");
 
             sut.InstallKiota();
 
@@ -133,7 +133,7 @@ namespace ApiClientCodeGen.Core.Tests.Installer
             mock.Verify(
                 c => c.Start(
                     It.IsAny<string>(),
-                    "tool update --global Microsoft.OpenApi.Kiota --version 1.39.0",
+                    "tool update --global Microsoft.OpenApi.Kiota --version 1.40.0",
                     null));
         }
 
@@ -143,7 +143,7 @@ namespace ApiClientCodeGen.Core.Tests.Installer
             DependencyInstaller sut)
         {
             var mock = Mock.Get(processLauncher);
-            SetupKiotaVersionOutput(mock, "1.40.0+abcdef");
+            SetupKiotaVersionOutput(mock, "1.41.0+abcdef");
 
             sut.InstallKiota();
 
