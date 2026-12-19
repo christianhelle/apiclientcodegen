@@ -68,7 +68,7 @@ Options:
   -?|-h|--help  Show help information.
 
 Commands:
-  kiota         Microsoft Kiota (v1.39.0)
+  kiota         Microsoft Kiota (v1.40.0)
   nswag         NSwag (v14.8.0)
   openapi       OpenAPI Generator (v7.28.0)
   refitter      Refitter (v2.4.3)
